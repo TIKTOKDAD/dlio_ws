@@ -20,8 +20,10 @@ def generate_launch_description():
 
     # Set default arguments
     rviz = LaunchConfiguration('rviz', default='false')
-    pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='points_raw')
-    imu_topic = LaunchConfiguration('imu_topic', default='imu_raw')
+    # pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/rslidar_points')  #实物的话题
+    pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/a300_0000/sensors/lidar3d_0/points')
+    # imu_topic = LaunchConfiguration('imu_topic', default='/IMU_data')  #实物的话题
+    imu_topic = LaunchConfiguration('imu_topic', default='/a300_0000/sensors/imu_0/data')
 
     # Define arguments
     declare_rviz_arg = DeclareLaunchArgument(
@@ -59,6 +61,9 @@ def generate_launch_description():
             ('kf_pose', 'dlio/odom_node/keyframes'),
             ('kf_cloud', 'dlio/odom_node/pointcloud/keyframe'),
             ('deskewed', 'dlio/odom_node/pointcloud/deskewed'),
+            # 把 DLIO 发布的 TF 隔离到 /dlio/tf
+            ('/tf', '/dlio/tf'),
+            ('/tf_static', '/dlio/tf_static'),
         ],
     )
 

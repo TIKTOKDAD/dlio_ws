@@ -12,11 +12,12 @@
 
 /**:
   ros__parameters:
-    use_sim_time: true
+    #use_sim_time: false   #实物是这个
+    use_sim_time: true   #开启仿真  
     frames/odom: odom
     frames/baselink: base_link
-    frames/lidar: lidar
-    frames/imu: imu
+    frames/lidar: lidar3d_0_laser
+    frames/imu: imu_0_link
 
     map/waitUntilMove: true
     map/dense/filtered: false

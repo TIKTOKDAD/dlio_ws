@@ -27,11 +27,29 @@
                                  0.,  0.,  1. ]
     imu/intrinsics/gyro/bias: [ 0.0, 0.0, 0.0 ]
 
-    extrinsics/baselink2imu/t: [ 0.006253, -0.011775, 0.007645 ] 
-    extrinsics/baselink2imu/R: [ 1.,  0.,  0.,
-                                 0.,  1.,  0.,
-                                 0.,  0.,  1. ]
-    extrinsics/baselink2lidar/t: [ 0.,  0.,  0. ]
-    extrinsics/baselink2lidar/R: [ 1.,  0.,  0.,
-                                   0.,  1.,  0.,
-                                   0.,  0.,  1. ]
+    # extrinsics/baselink2lidar/t: [0.08, 0.0, 0.23]
+    # extrinsics/baselink2lidar/R: [
+    #                               1.0, 0.0, 0.0,
+    #                               0.0, 1.0, 0.0,
+    #                               0.0, 0.0, 1.0
+    #                              ]
+
+    # extrinsics/baselink2imu/t: [-0.105, 0.0, 0.03]
+    # extrinsics/baselink2imu/R: [
+    #                              1.0, 0.0, 0.0,
+    #                              0.0, 1.0, 0.0,
+    #                              0.0, 0.0, 1.0
+    #                            ]
+    extrinsics/baselink2lidar/t: [0.0, 0.0, 0.658]
+    extrinsics/baselink2lidar/R: [
+                                  1.0, 0.0, 0.0,
+                                  0.0, 1.0, 0.0,
+                                  0.0, 0.0, 1.0
+                                ]
+
+    extrinsics/baselink2imu/t: [0.059, 0.0, 0.164]
+    extrinsics/baselink2imu/R: [
+                                1.0, 0.0, 0.0,
+                                0.0, 1.0, 0.0,
+                                0.0, 0.0, 1.0
+                              ]
