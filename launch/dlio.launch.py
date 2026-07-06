@@ -62,8 +62,8 @@ def generate_launch_description():
             ('kf_cloud', 'dlio/odom_node/pointcloud/keyframe'),
             ('deskewed', 'dlio/odom_node/pointcloud/deskewed'),
             # 把 DLIO 发布的 TF 隔离到 /dlio/tf
-            ('/tf', '/dlio/tf'),
-            ('/tf_static', '/dlio/tf_static'),
+            # ('/tf', '/dlio/tf'),
+            # ('/tf_static', '/dlio/tf_static'),
         ],
     )
 

@@ -40,7 +40,7 @@
     #                              0.0, 1.0, 0.0,
     #                              0.0, 0.0, 1.0
     #                            ]
-    extrinsics/baselink2lidar/t: [0.0, 0.0, 0.658]
+    extrinsics/baselink2lidar/t: [0.0, 0.0, 0.681]
     extrinsics/baselink2lidar/R: [
                                   1.0, 0.0, 0.0,
                                   0.0, 1.0, 0.0,
@@ -53,3 +53,6 @@
                                 0.0, 1.0, 0.0,
                                 0.0, 0.0, 1.0
                               ]
+
+# ros2 run tf2_ros tf2_echo base_link lidar3d_0_sensor_link   --ros-args -r /tf:=/a300_0000/tf -r /tf_static:=/a300_0000/tf_static
+# ros2 run tf2_ros tf2_echo base_link imu_0_link  --ros-args -r /tf:=/a300_0000/tf -r /tf_static:=/a300_0000/tf_static

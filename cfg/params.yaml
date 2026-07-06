@@ -16,8 +16,8 @@
     use_sim_time: true   #开启仿真  
     frames/odom: odom
     frames/baselink: base_link
-    frames/lidar: lidar3d_0_laser
-    frames/imu: imu_0_link
+    frames/lidar: lidar3d_0_sensor_link_dlio
+    frames/imu: imu_0_link_dlio
 
     map/waitUntilMove: true
     map/dense/filtered: false
