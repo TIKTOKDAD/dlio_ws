@@ -20,10 +20,10 @@ def generate_launch_description():
 
     # Set default arguments
     rviz = LaunchConfiguration('rviz', default='false')
-    # pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/rslidar_points')  #实物的话题
-    pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/a300_0000/sensors/lidar3d_0/points')
-    # imu_topic = LaunchConfiguration('imu_topic', default='/IMU_data')  #实物的话题
-    imu_topic = LaunchConfiguration('imu_topic', default='/a300_0000/sensors/imu_0/data')
+    pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/rslidar_points')  #实物的话题
+    # pointcloud_topic = LaunchConfiguration('pointcloud_topic', default='/a300_0000/sensors/lidar3d_0/points')
+    imu_topic = LaunchConfiguration('imu_topic', default='/IMU_data')  #实物的话题
+    # imu_topic = LaunchConfiguration('imu_topic', default='/a300_0000/sensors/imu_0/data')
 
     # Define arguments
     declare_rviz_arg = DeclareLaunchArgument(
